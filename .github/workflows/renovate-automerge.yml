@@ -1,12 +1,12 @@
 name: Renovate AutoMerge
 
 on:
-  pull_request:
+  pull_request: null
 
 jobs:
   automerge:
     if: contains(github.head_ref, 'renovate/')
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
